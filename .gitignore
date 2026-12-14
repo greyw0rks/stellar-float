@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+.env*
+**/target/
+*.tsbuildinfo
+next-env.d.ts
+**/test_snapshots/

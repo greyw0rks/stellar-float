@@ -1,0 +1,39 @@
+{
+  "name": "@greyw0rks/float-stellar",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "deployment.json"
+  ],
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "sdk": "tsc packages/sdk/index.ts --outDir dist --declaration --target es2022 --module nodenext --skipLibCheck --strict",
+    "test": "node tests/live.mjs",
+    "e2e": "node tests/browser.mjs",
+    "deploy": "node scripts/deploy-testnet.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource/dm-serif-display": "5.3.1",
+    "@stellar/freighter-api": "6.0.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "lucide-react": "1.91.0",
+    "next": "16.5.1",
+    "playwright": "1.66.0",
+    "prettier": "3.10.3",
+    "qrcode.react": "4.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3"
+  }
+}
